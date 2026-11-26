@@ -1,6 +1,6 @@
 ![Verifying the arithmetic inside AI chips](banner.png)
 
-I work on verifying the arithmetic inside AI chips.
+I'm an independent researcher in AI software, AI hardware and semiconductors. A large part of my work is verifying the arithmetic inside AI chips.
 
 Low-precision formats like OCP MX (4, 6 and 8-bit floats that share one scale per block) are cheap to store and awkward to get exactly right in hardware. Most of my time goes into one question: does this dot-product unit return the correctly rounded answer for every input, and can that be proved rather than simulated until somebody gets tired.
 
@@ -13,4 +13,4 @@ Lately:
 
 I care more about results you can re-run than results you have to take on trust.
 
-If you design arithmetic units and want a second pair of eyes on one, write to me: aalhorini@gmail.com
+If you design arithmetic units and want a second pair of eyes on one, write to me: aalherani@gmail.com
